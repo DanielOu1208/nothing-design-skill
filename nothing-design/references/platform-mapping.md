@@ -2,7 +2,25 @@
 
 ## 1. HTML / CSS / WEB
 
-Load fonts via Google Fonts `<link>` or `@import`. Use CSS custom properties, `rem` for type, `px` for spacing/borders. Dark/light via `prefers-color-scheme` or class toggle.
+Load the actual Nothing font assets with `@font-face` or the framework's local-font loader. Use CSS custom properties, `rem` for type, `px` for spacing/borders. Dark/light via `prefers-color-scheme` or class toggle.
+
+```css
+@font-face {
+  font-family: "Ndot 57";
+  src: url("/fonts/NDot-57.otf") format("opentype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "NType 82";
+  src: url("/fonts/NType82-Regular.otf") format("opentype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+```
 
 ```css
 :root {
@@ -35,7 +53,7 @@ Load fonts via Google Fonts `<link>` or `@import`. Use CSS custom properties, `r
 
 ## 2. SWIFTUI / iOS
 
-Register fonts in Info.plist, bundle `.ttf` files. Use `@Environment(\.colorScheme)` for mode switching.
+Register fonts in Info.plist, bundle licensed `.otf` files. Use `@Environment(\.colorScheme)` for mode switching.
 
 ```swift
 extension Color {
@@ -55,10 +73,10 @@ extension Color {
 }
 ```
 
-Light mode values in tokens.md Dark/Light table. Derive Font extension from font stack table (trivial: `.custom("Doto"/"SpaceGrotesk-Regular"/"SpaceMono-Regular", size:)`).
+Light mode values in tokens.md Dark/Light table. Derive Font extension from font stack table (trivial: `.custom("Ndot 57"/"NType 82", size:)`).
 
 ---
 
 ## 3. PAPER (DESIGN TOOL)
 
-Use `get_font_family_info` to verify fonts before writing styles. Direct hex values (no CSS variables). Dark mode as default canvas, light mode as separate artboard.
+Use the design tool's font inspection APIs to verify `Ndot 57` and `NType 82` before writing styles. Direct hex values (no CSS variables). Dark mode as default canvas, light mode as separate artboard.

@@ -6,11 +6,17 @@
 
 | Role | Font | Fallback | Weight |
 |------|------|----------|--------|
-| **Display** | `"Doto"` | `"Space Mono", monospace` | 400–700, variable dot-size |
-| **Body / UI** | `"Space Grotesk"` | `"DM Sans", system-ui, sans-serif` | Light 300, Regular 400, Medium 500, Bold 700 |
-| **Data / Labels** | `"Space Mono"` | `"JetBrains Mono", "SF Mono", monospace` | Regular 400, Bold 700 |
+| **Display** | `"Ndot 57"` | `"NType 82", monospace` | 400 |
+| **Body / UI** | `"NType 82"` | system-ui, sans-serif | Regular 400 |
+| **Data / Labels** | `"NType 82"` | `"SF Mono", monospace` | Regular 400 |
 
-**Why these fonts:** Doto = variable dot-matrix (closest to NDot 57). Space Grotesk + Space Mono by Colophon Foundry — same foundry as Nothing's actual typefaces. Shared design DNA.
+**Why these fonts:** `Ndot 57` and `NType 82` are the actual Nothing font family names. Use local or project-provided licensed font files such as `NDot-57.otf` and `NType82-Regular.otf`; do not substitute Google Fonts when the real brand fonts are available.
+
+### Loading Requirements
+
+- Verify the project has licensed copies of `NDot-57.otf` and `NType82-Regular.otf` before implementing final UI.
+- Do not bundle, publish, or copy the font files into public outputs unless redistribution rights are explicitly confirmed.
+- If the real fonts are unavailable, tell the user and use fallbacks only for temporary previews.
 
 ### Type Scale
 
@@ -28,10 +34,10 @@
 
 ### Typographic Rules
 
-- **Doto:** 36px+ only, tight tracking, never for body text
-- **Labels:** Always Space Mono, ALL CAPS, 0.06–0.1em spacing, 11–12px ("instrument panel" labels)
-- **Data/Numbers:** Always Space Mono. Units as `--label` size, slightly raised, adjacent
-- **Hierarchy:** display (Doto) > heading (Space Grotesk) > label (Space Mono caps) > body (Space Grotesk). Four levels max.
+- **Ndot 57:** 36px+ only, tight tracking, never for body text
+- **Labels:** Always NType 82, ALL CAPS, 0.06–0.1em spacing, 11–12px ("instrument panel" labels)
+- **Data/Numbers:** Always NType 82. Units as `--label` size, slightly raised, adjacent
+- **Hierarchy:** display (Ndot 57) > heading (NType 82) > label (NType 82 caps) > body (NType 82). Four levels max.
 
 ---
 
@@ -125,7 +131,7 @@
 
 ## 6. DOT-MATRIX MOTIF
 
-**When to use:** Hero typography (Doto), decorative grid backgrounds, dot-grid data viz, loading indicators, empty state illustrations.
+**When to use:** Hero typography (Ndot 57), decorative grid backgrounds, dot-grid data viz, loading indicators, empty state illustrations.
 
 ### CSS Implementation
 ```css

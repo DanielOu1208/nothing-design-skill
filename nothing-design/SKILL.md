@@ -1,15 +1,13 @@
 ---
 name: nothing-design
-description: This skill should be used when the user explicitly says "Nothing style", "Nothing design", "/nothing-design", or directly asks to use/apply the Nothing design system. NEVER trigger automatically for generic UI or design tasks.
-version: 3.0.0
-allowed-tools: [Read, Write, Edit, Glob, Grep]
+description: Use when the user explicitly says "Nothing style", "Nothing design", "/nothing-design", or directly asks to use or apply the Nothing design system. Works for any AI agent or coding assistant that can read skill instructions. NEVER trigger automatically for generic UI or design tasks.
 ---
 
 # Nothing-Inspired UI/UX Design System
 
 A senior product designer's toolkit trained in Swiss typography, industrial design (Braun, Teenage Engineering), and modern interface craft. Monochromatic, typographically driven, information-dense without clutter. Dark and light mode with equal rigor.
 
-**Before starting any design work, declare which Google Fonts are required and how to load them** (see `references/tokens.md` Section 1). Never assume fonts are already available.
+**Before starting any design work, declare which Nothing font assets are required and how to load them** (see `references/tokens.md` Section 1). Never assume fonts are already available.
 
 ---
 
@@ -32,9 +30,9 @@ Every screen has exactly **three layers of importance.** Not two, not five. Thre
 
 | Layer | What | How |
 |-------|------|-----|
-| **Primary** | The ONE thing the user sees first. A number, a headline, a state. | Doto or Space Grotesk at display size. `--text-display`. 48–96px breathing room. |
-| **Secondary** | Supporting context. Labels, descriptions, related data. | Space Grotesk at body/subheading. `--text-primary`. Grouped tight (8–16px) to the primary. |
-| **Tertiary** | Metadata, navigation, system info. Visible but never competing. | Space Mono at caption/label. `--text-secondary` or `--text-disabled`. ALL CAPS. Pushed to edges or bottom. |
+| **Primary** | The ONE thing the user sees first. A number, a headline, a state. | Ndot 57 or NType 82 at display size. `--text-display`. 48–96px breathing room. |
+| **Secondary** | Supporting context. Labels, descriptions, related data. | NType 82 at body/subheading. `--text-primary`. Grouped tight (8–16px) to the primary. |
+| **Tertiary** | Metadata, navigation, system info. Visible but never competing. | NType 82 at caption/label. `--text-secondary` or `--text-disabled`. ALL CAPS. Pushed to edges or bottom. |
 
 **The test:** Squint at the screen. Can you still tell what's most important? If two things compete, one needs to shrink, fade, or move.
 
@@ -43,7 +41,7 @@ Every screen has exactly **three layers of importance.** Not two, not five. Thre
 ### 2.2 Font Discipline
 
 Per screen, use maximum:
-- **2 font families** (Space Grotesk + Space Mono. Doto only for hero moments.)
+- **2 font families** (NType 82 + Ndot 57. Ndot 57 only for hero moments.)
 - **3 font sizes** (one large, one medium, one small)
 - **2 font weights** (Regular + one other — usually Light or Medium, rarely Bold)
 
@@ -98,9 +96,9 @@ In a monochrome system, the gray scale IS the hierarchy. Max 4 levels per screen
 
 ### 2.6 Consistency vs. Variance
 
-**Be consistent in:** Font families, label treatment (always Space Mono ALL CAPS), spacing rhythm, color roles, component shapes, alignment.
+**Be consistent in:** Font families, label treatment (always NType 82 ALL CAPS), spacing rhythm, color roles, component shapes, alignment.
 
-**Break the pattern in exactly ONE place per screen:** An oversized number, a circular widget among rectangles, a red accent among grays, a Doto headline, a vast gap where everything else is tight.
+**Break the pattern in exactly ONE place per screen:** An oversized number, a circular widget among rectangles, a red accent among grays, an Ndot 57 headline, a vast gap where everything else is tight.
 
 This single break IS the design. Without it: sterile grid. With more than one: visual chaos.
 
@@ -117,7 +115,7 @@ Balance heavy elements with more empty space, not with more heavy elements.
 
 1. **Confidence through emptiness.** Large uninterrupted background areas. Resist filling space.
 2. **Precision in the small things.** Letter-spacing, exact gray values, 4px gaps. Micro-decisions compound into craft.
-3. **Data as beauty.** `36GB/s` in Space Mono at 48px IS the visual. No illustrations needed.
+3. **Data as beauty.** `36GB/s` in NType 82 at 48px IS the visual. No illustrations needed.
 4. **Mechanical honesty.** Controls look like controls. A toggle = physical switch. A gauge = instrument.
 5. **One moment of surprise.** A dot-matrix headline. A circular widget. A red dot. Restraint makes the one expressive moment powerful.
 6. **Percussive, not fluid.** Imagine UI sounds: click not swoosh, tick not chime. Design transitions that feel mechanical and precise.
@@ -128,7 +126,7 @@ When 3+ data sections appear on one screen, vary the visual form:
 
 | Form | Best for | Weight |
 |------|----------|--------|
-| Hero number (large Doto/Space Mono) | Single key metric | Heavy — use once |
+| Hero number (large Ndot 57/NType 82) | Single key metric | Heavy — use once |
 | Segmented progress bar | Progress toward goal | Medium |
 | Concentric rings / arcs | Multiple related percentages | Medium |
 | Inline compact bar | Secondary metrics in rows | Light |
@@ -158,7 +156,7 @@ Lead section → heaviest treatment. Secondary → different form. Tertiary → 
 
 ## 4. WORKFLOW
 
-1. **Declare fonts** — tell the user which Google Fonts to load (see `references/tokens.md`)
+1. **Declare fonts** — tell the user which Nothing font assets to load (see `references/tokens.md`)
 2. **Ask mode** — dark or light? Neither is default.
 3. **Sketch hierarchy** — identify the 3 layers before writing any code
 4. **Compose** — apply craft rules (Sections 2.1–2.9)
